@@ -4,7 +4,7 @@
 ---
 
 ### Professional Summary
-I am a final-year Computer Science and Engineering student specializing in full-stack software development and high-level systems architecture. My engineering focus lies at the intersection of low-level systems programming and modern web technologies. I am dedicated to building performant, scalable applications and actively research emerging paradigms in distributed systems and real-time networking. 
+I am a final-year Computer Science and Engineering student specializing in full-stack software development and high-level systems architecture. My engineering focus lies at the intersection of low-level systems programming and modern web technologies. I am dedicated to building performant, scalable applications and actively research emerging paradigms in distributed systems and real-time networking.
 
 ### Technical Expertise
 
